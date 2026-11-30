@@ -1,4 +1,4 @@
-kname: Build Redo Image
+name: Build Redo Image
 
 on:
   push:
