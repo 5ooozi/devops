@@ -1,14 +1,14 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: guestbook
+  name: guestbook-redo
   namespace: argocd
 spec:
   project: default
   source:
     repoURL: https://github.com/5ooozi/devops.git
     targetRevision: main
-    path: guestbook/k8s # YAML 적용
+    path: project/guestbook/k8s # YAML 적용
   destination:
     server: https://kubernetes.default.svc
     namespace: default
