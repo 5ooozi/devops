@@ -15,7 +15,7 @@ env:
   IMAGE_NAME: ${{ github.repository_owner }}/guestbook
 
 jobs:
-  build:
+  build-redo:
     runs-on: ubuntu-latest
     permissions:
       contents: read
